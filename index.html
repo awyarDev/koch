@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>کۆچی پێغەمبەر (د.خ) · گەشتێک کە مێژووی مرۆڤایەتیی گۆڕی</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div id="progress-bar"></div>
+
+    <div class="toast" id="toast"></div>
+
+    <nav id="main-nav">
+        <a href="#home" class="nav-logo">
+            <div class="nav-logo-icon"><i class="fas fa-moon"></i></div>
+            کۆچی پێغەمبەر
+        </a>
+        <ul class="nav-links">
+            <li><a href="#reasons"><i class="fas fa-flag fa-xs"></i>هۆکارەکان</a></li>
+            <li><a href="#route"><i class="fas fa-route fa-xs"></i>نەخشە</a></li>
+            <li><a href="#plan"><i class="fas fa-sitemap fa-xs"></i>پلان</a></li>
+            <li><a href="#moments"><i class="fas fa-quote-right fa-xs"></i>ساتەکان</a></li>
+            <li><a href="#arrival"><i class="fas fa-mosque fa-xs"></i>گەیشتن</a></li>
+            <li><a href="#achievements"><i class="fas fa-award fa-xs"></i>دەستکەوتەکان</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="btn-icon gold" id="theme-btn" title="گۆڕینی ڕووکار">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="مێنۆ">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <ul>
+            <li><a href="#reasons"><i class="fas fa-flag"></i>هۆکار و زەمینەسازیی کۆچ</a></li>
+            <li><a href="#route"><i class="fas fa-route"></i>نەخشەی ڕێگەی کۆچەکە</a></li>
+            <li><a href="#plan"><i class="fas fa-sitemap"></i>پلانی ستراتیژی</a></li>
+            <li><a href="#moments"><i class="fas fa-heart"></i>دیمەنە کاریگەرەکان</a></li>
+            <li><a href="#arrival"><i class="fas fa-mosque"></i>گەیشتن بە مەدینە</a></li>
+            <li><a href="#achievements"><i class="fas fa-award"></i>دەستکەوتەکانی کۆچ</a></li>
+        </ul>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-grad"></div>
+        <div class="hero-orb" style="width:500px;height:500px;background:radial-gradient(circle,rgba(27,67,50,.35),transparent 70%);top:10%;right:15%;--dur:25s;--tx:-30px;--ty:20px"></div>
+        <div class="hero-orb" style="width:350px;height:350px;background:radial-gradient(circle,rgba(201,168,76,.07),transparent 70%);bottom:20%;left:10%;--dur:18s;--delay:-8s;--tx:20px;--ty:-15px"></div>
+        <div class="hero-inner">
+            <div class="hero-badge fi">
+                <div class="badge-dot"></div>
+                ٦٢٢ی زایینی · سەرەتای ساڵنامەی کۆچی
+            </div>
+            <h1 class="fi fd1">
+                کۆچی <span>پێغەمبەر (د.خ)</span><br/>
+                گەشتێک کە مێژووی<br/>مرۆڤایەتیی گۆڕی
+            </h1>
+            <p class="hero-sub fi fd2">
+                کۆچکردن تەنیا دوورکەوتنەوە نەبوو لە ستەم ، بەڵکو وەرچەرخانێکی ستراتیژی بوو کە ڕێڕەوی مێژووی جیهانی گۆڕی و بووە سەرەتای ساڵنامەی کۆچی.
+            </p>
+            <div class="hero-ctas fi fd3">
+                <a href="#reasons" class="hero-cta-primary"><i class="fas fa-arrow-down"></i> دەستپێکردنی گەشتە مێژووییەکە</a>
+                <a href="#route" class="hero-cta-secondary"><i class="fas fa-map-marked-alt"></i> بینینی نەخشەکە</a>
+            </div>
+        </div>
+        <div class="scroll-ind">
+            <span>بۆ خوارەوە</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <div class="stats-strip">
+        <div class="stats-inner">
+            <div class="stat-item fi">
+                <div class="stat-num" data-count="13">٠</div>
+                <div class="stat-label"><i class="far fa-clock stat-icon"></i> ساڵ لە مەککە</div>
+            </div>
+            <div class="stat-item fi fd1">
+                <div class="stat-num" data-count="400">٠</div>
+                <div class="stat-label"><i class="fas fa-route stat-icon"></i> کیلۆمەتر بیابان</div>
+            </div>
+            <div class="stat-item fi fd2">
+                <div class="stat-num" data-count="3">٠</div>
+                <div class="stat-label"><i class="fas fa-mountain stat-icon"></i> ڕۆژ لە ئەشکەوتی سەور</div>
+            </div>
+            <div class="stat-item fi fd3">
+                <div class="stat-num" data-count="8">٠</div>
+                <div class="stat-label"><i class="fas fa-road stat-icon"></i> ڕۆژ گەشتکردن</div>
+            </div>
+            <div class="stat-item fi fd4">
+                <div class="stat-num" data-count="1">٠</div>
+                <div class="stat-label"><i class="fas fa-flag stat-icon"></i> دەوڵەتی نوێی ئیسلامی</div>
+            </div>
+        </div>
+    </div>
+
+    <section class="s1" id="reasons">
+        <div class="section-inner">
+            <div class="section-header fi">
+                <span class="section-tag"><i class="fas fa-circle fa-xs"></i> بەشی یەکەم</span>
+                <h2>هۆکار و زەمینەسازیی کۆچ</h2>
+                <div class="ornament-line"><i class="fas fa-star-and-crescent"></i></div>
+                <p>تیشک خستنە سەر ئەو بارودۆخانەی کە وایانکرد پێغەمبەر (د.خ) کۆچ بکات بۆ مەدینە</p>
+            </div>
+            <div class="cards-grid">
+                <div class="reason-card fi">
+                    <div class="card-icon"><i class="fas fa-hand-fist"></i></div>
+                    <h3>ئازار و ئەشکەنجەی مەککە</h3>
+                    <p>لە سەرەتای بانگەوازی ئیسلام لە مەککە، قوڕەیشییەکان دەستیان بە ئازاردانی موسڵمانە نوێیەکان کرد. گەمارۆی ئابووری و دەروونییان خستە سەریان کە ١٣ ساڵی خایاند.</p>
+                    <span class="card-year"><i class="far fa-calendar-alt"></i> ١٣ ساڵ خۆڕاگری</span>
+                </div>
+                <div class="reason-card fi fd1">
+                    <div class="card-icon"><i class="fas fa-handshake"></i></div>
+                    <h3>پەیماننامەکانی عەقەبە</h3>
+                    <p>پێش کۆچکردن، پێغەمبەر (د.خ) لە عەقەبە دوو پەیماننامەی لەگەڵ هۆزەکانی ئەوس و خەزرەجی مەدینە بەست. ئەم پەیماننامانە بناغەی سیاسی و سەربازییان بۆ دامەزراندنی دەوڵەتی ئیسلامی دانا.</p>
+                    <span class="card-year"><i class="fas fa-gavel"></i> بناغەی سیاسی</span>
+                </div>
+                <div class="reason-card fi fd2">
+                    <div class="card-icon"><i class="fas fa-skull"></i></div>
+                    <h3>پلانی شەهیدکردن</h3>
+                    <p>لە دارولنەدووە، قوڕەیشییەکان پلانێکیان داڕشت: لە هەر هۆزێکی قوڕەیش گەنجێک هەڵبژێرن بۆ ئەوەی پێکەوە پێغەمبەر (د.خ) شەهید بکەن، تاوەکو خوێنەکەی بەسەر هۆزەکاندا دابەش ببێت. ئەم مەترسییە وایکرد کۆچکردن ببێتە پێویستییەکی خێرا.</p>
+                    <span class="card-year"><i class="far fa-clock"></i> ساتی یەکلاکەرەوە</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="s2" id="route">
+    <div class="section-inner">
+        <div class="section-header fi">
+            <span class="section-tag"><i class="fas fa-circle fa-xs"></i> بەشی دووەم</span>
+            <h2>نەخشەی ڕێگەی کۆچەکە</h2>
+            <div class="ornament-line"><i class="fas fa-route"></i></div>
+            <p>گەشتی ٤٠٠ کیلۆمەتری لە مەککەوە بۆ مەدینە — ڕێگەیەکی نهێنی و سەرکردایەتییەکی مەزن لە دڵی بیابانی عەرەبستاندا</p>
+        </div>
+        <div class="map-outer fi">
+            <div class="desert-map-wrap" id="desert-map">
+                <svg class="map-svg" viewBox="0 0 1000 480" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#03090a"/>
+                            <stop offset="40%" stop-color="#071a12"/>
+                            <stop offset="100%" stop-color="#0e2218"/>
+                        </linearGradient>
+                        <linearGradient id="duneGrad1" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#5a3e1c"/>
+                            <stop offset="100%" stop-color="#2a1c08"/>
+                        </linearGradient>
+                        <linearGradient id="duneGrad2" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#4a3215"/>
+                            <stop offset="100%" stop-color="#1e1206"/>
+                        </linearGradient>
+                        <linearGradient id="duneGrad3" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#3d2810"/>
+                            <stop offset="100%" stop-color="#151008"/>
+                        </linearGradient>
+                        <radialGradient id="cityGlowM" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.7"/>
+                            <stop offset="30%" stop-color="#c9a84c" stop-opacity="0.3"/>
+                            <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+                        </radialGradient>
+                        <radialGradient id="cityGlowMad" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#52b788" stop-opacity="0.6"/>
+                            <stop offset="30%" stop-color="#52b788" stop-opacity="0.25"/>
+                            <stop offset="100%" stop-color="#52b788" stop-opacity="0"/>
+                        </radialGradient>
+                        <radialGradient id="caveGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#c9a84c" stop-opacity="0.4"/>
+                            <stop offset="100%" stop-color="#c9a84c" stop-opacity="0"/>
+                        </radialGradient>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="4" result="blur"/>
+                            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                        </filter>
+                        <filter id="softGlow">
+                            <feGaussianBlur stdDeviation="2"/>
+                        </filter>
+                        <filter id="textGlow">
+                            <feGaussianBlur stdDeviation="1" result="blur"/>
+                            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                        </filter>
+                        <marker id="routeArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                            <path d="M2 2L8 5L2 8" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round"/>
+                        </marker>
+                        <pattern id="sandPat" x="0" y="0" width="6" height="6" patternUnits="userSpaceOnUse">
+                            <circle cx="1" cy="1" r="0.5" fill="rgba(180,130,60,0.06)"/>
+                            <circle cx="4" cy="4" r="0.3" fill="rgba(160,110,40,0.04)"/>
+                            <circle cx="2" cy="5" r="0.4" fill="rgba(170,120,50,0.03)"/>
+                        </pattern>
+                    </defs>
+
+                    <rect width="1000" height="480" fill="url(#skyGrad)"/>
+                    <g opacity="0.9">
+                        <circle cx="60" cy="40" r="1.5" fill="#fff" opacity=".9" class="star-twinkle"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></circle>
+                        <circle cx="140" cy="25" r="1.8" fill="#fff" opacity=".8" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4s" repeatCount="indefinite"/></circle>
+                        <circle cx="230" cy="50" r="1.2" fill="#fff" opacity=".7" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="2.5s" repeatCount="indefinite"/></circle>
+                        <circle cx="320" cy="20" r="1.6" fill="#fff" opacity=".9" class="star-twinkle"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.5s" repeatCount="indefinite"/></circle>
+                        <circle cx="380" cy="65" r="1.3" fill="#fff" opacity=".6" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+                        <circle cx="460" cy="30" r="1.7" fill="#fff" opacity=".9" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.2s" repeatCount="indefinite"/></circle>
+                        <circle cx="540" cy="15" r="1.2" fill="#fff" opacity=".8" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="2.7s" repeatCount="indefinite"/></circle>
+                        <circle cx="620" cy="55" r="1.4" fill="#fff" opacity=".7" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="3.8s" repeatCount="indefinite"/></circle>
+                        <circle cx="700" cy="25" r="1.8" fill="#fff" opacity=".9" class="star-twinkle"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.9s" repeatCount="indefinite"/></circle>
+                        <circle cx="780" cy="45" r="1.2" fill="#fff" opacity=".7" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.8;0.3" dur="3.1s" repeatCount="indefinite"/></circle>
+                        <circle cx="860" cy="18" r="1.5" fill="#fff" opacity=".8" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
+                        <circle cx="940" cy="60" r="1.3" fill="#fff" opacity=".6" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.7;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+                        <circle cx="200" cy="90" r="1" fill="#fff" opacity=".5" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.3s" repeatCount="indefinite"/></circle>
+                        <circle cx="500" cy="80" r="1.1" fill="#fff" opacity=".5" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.6;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
+                        <circle cx="750" cy="75" r="1" fill="#fff" opacity=".5" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.6;0.2" dur="3.7s" repeatCount="indefinite"/></circle>
+                        <circle cx="110" cy="100" r="0.9" fill="#fff" opacity=".4" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.5;0.2" dur="2.9s" repeatCount="indefinite"/></circle>
+                        <circle cx="420" cy="95" r="1" fill="#fff" opacity=".4" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.5;0.3" dur="3.4s" repeatCount="indefinite"/></circle>
+                        <circle cx="820" cy="88" r="0.9" fill="#fff" opacity=".5" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.6;0.2" dur="2.8s" repeatCount="indefinite"/></circle>
+                        <circle cx="300" cy="70" r="0.9" fill="#fff" opacity=".6" class="star-twinkle"><animate attributeName="opacity" values="0.3;0.7;0.3" dur="3s" repeatCount="indefinite"/></circle>
+                        <circle cx="650" cy="40" r="1" fill="#fff" opacity=".7" class="star-twinkle"><animate attributeName="opacity" values="0.2;0.7;0.2" dur="3.5s" repeatCount="indefinite"/></circle>
+                    </g>
+
+                    <circle cx="120" cy="75" r="45" fill="#f5e8c0" opacity=".15" filter="url(#glow)"/>
+                    <circle cx="120" cy="75" r="30" fill="#f5e8c0" opacity=".95"/>
+                    <circle cx="135" cy="68" r="24" fill="#071a12"/>
+                    <circle cx="132" cy="72" r="3" fill="#f5e8c0" opacity=".15"/>
+                    <circle cx="140" cy="80" r="2" fill="#f5e8c0" opacity=".1"/>
+                    <path d="M0 350 Q100 310 200 330 Q300 350 400 320 Q500 290 600 310 Q700 330 800 300 Q900 270 1000 290 L1000 480 L0 480Z" fill="url(#duneGrad2)" opacity=".6">
+                        <animate attributeName="d" values="M0 350 Q100 310 200 330 Q300 350 400 320 Q500 290 600 310 Q700 330 800 300 Q900 270 1000 290 L1000 480 L0 480Z;M0 355 Q100 315 200 335 Q300 355 400 325 Q500 295 600 315 Q700 335 800 305 Q900 275 1000 295 L1000 480 L0 480Z;M0 350 Q100 310 200 330 Q300 350 400 320 Q500 290 600 310 Q700 330 800 300 Q900 270 1000 290 L1000 480 L0 480Z" dur="10s" repeatCount="indefinite"/>
+                    </path>
+                    <path d="M0 360 Q120 330 240 350 Q360 370 480 340 Q600 310 720 340 Q840 370 1000 340 L1000 480 L0 480Z" fill="url(#duneGrad1)" opacity=".8"/>
+                    <path d="M0 360 Q120 330 240 350 Q360 370 480 340 Q600 310 720 340 Q840 370 1000 340 L1000 480 L0 480Z" fill="url(#sandPat)"/>
+                    <path d="M0 380 Q130 360 260 380 Q390 400 520 375 Q650 350 780 375 Q910 400 1000 375 L1000 480 L0 480Z" fill="url(#duneGrad3)" opacity=".9"/>
+                    <path d="M0 400 Q140 390 280 405 Q420 420 560 400 Q700 380 840 400 Q980 420 1000 410 L1000 480 L0 480Z" fill="#1a1208" opacity=".4"/>
+
+                    <circle cx="790" cy="360" r="85" fill="url(#cityGlowM)" opacity=".6">
+                        <animate attributeName="opacity" values="0.4;0.7;0.4" dur="3s" repeatCount="indefinite"/>
+                    </circle>
+                    <g fill="#1a0e06" opacity=".9">
+                        <rect x="758" y="346" width="12" height="22" rx="1"/>
+                        <rect x="774" y="338" width="14" height="30" rx="1"/>
+                        <rect x="792" y="332" width="16" height="36" rx="1"/>
+                        <rect x="812" y="340" width="14" height="28" rx="1"/>
+                        <rect x="830" y="346" width="12" height="22" rx="1"/>
+                        <rect x="794" y="326" width="12" height="16" rx="0" fill="#2a1808"/>
+                        <rect x="792" y="334" width="16" height="8" rx="0" fill="#3a2010"/>
+                        <line x1="800" y1="326" x2="800" y2="342" stroke="#4a3020" stroke-width="1"/>
+                    </g>
+                    <text x="790" y="405" text-anchor="middle" fill="#e0c269" font-size="18" font-weight="800" font-family="'KF','Noto Sans Arabic',sans-serif" letter-spacing="1">مەککە</text>
+                    <circle class="city-pulse" cx="790" cy="360" r="22" fill="none" stroke="#c9a84c" stroke-width="2.5">
+                        <animate attributeName="r" values="18;24;18" dur="2.5s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="2.5s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="790" cy="360" r="12" fill="#1b4332" stroke="#c9a84c" stroke-width="3"/>
+                    <circle cx="790" cy="360" r="5" fill="#c9a84c">
+                        <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="1;0.6;1" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+
+                    <circle cx="830" cy="285" r="32" fill="url(#caveGlow)"/>
+                    <circle cx="830" cy="285" r="15" fill="none" stroke="rgba(201,168,76,0.5)" stroke-width="2" stroke-dasharray="6,4">
+                        <animate attributeName="stroke-dashoffset" values="0;-20" dur="3s" repeatCount="indefinite"/>
+                    </circle>
+                    <path d="M818 285 Q830 260 842 285 L830 292Z" fill="#2a1e10" stroke="rgba(201,168,76,0.8)" stroke-width="2"/>
+                    <path d="M825 278 Q830 272 835 278" fill="none" stroke="rgba(201,168,76,0.4)" stroke-width="1"/>
+                    <text x="830" y="267" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="11" font-weight="700" font-family="'KF','Noto Sans Arabic',sans-serif">ئەشکەوتی سەور</text>
+                    <circle cx="830" cy="285" r="5" fill="#c9a84c" opacity="0.8">
+                        <animate attributeName="opacity" values="0.5;0.9;0.5" dur="2.5s" repeatCount="indefinite"/>
+                    </circle>
+
+                    <circle cx="170" cy="320" r="90" fill="url(#cityGlowMad)" opacity=".5">
+                        <animate attributeName="opacity" values="0.3;0.6;0.3" dur="3.5s" repeatCount="indefinite"/>
+                    </circle>
+                    <g fill="#0a1810" opacity=".9">
+                        <rect x="132" y="326" width="12" height="22" rx="1"/>
+                        <rect x="148" y="318" width="14" height="30" rx="1"/>
+                        <rect x="166" y="310" width="16" height="38" rx="1"/>
+                        <rect x="186" y="316" width="14" height="32" rx="1"/>
+                        <rect x="204" y="324" width="12" height="24" rx="1"/>
+                        <rect x="168" y="303" width="12" height="12" rx="0" fill="#0e2218"/>
+                        <path d="M167 303 Q174 290 181 303Z" fill="#0e2818"/>
+                        <rect x="158" y="298" width="5" height="18" rx="1" fill="#0a1a14"/>
+                        <rect x="157" y="296" width="7" height="3" rx="1" fill="#1a3828"/>
+                        <circle cx="174" cy="298" r="4" fill="#2d6a4f" opacity=".9"/>
+                    </g>
+                    <text x="170" y="295" text-anchor="middle" fill="#52b788" font-size="18" font-weight="800" font-family="'KF','Noto Sans Arabic',sans-serif" letter-spacing="1">مەدینە</text>
+                    <circle class="city-pulse-2" cx="170" cy="320" r="24" fill="none" stroke="#52b788" stroke-width="2.5">
+                        <animate attributeName="r" values="20;26;20" dur="3s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="0.8;0.3;0.8" dur="3s" repeatCount="indefinite"/>
+                    </circle>
+                    <circle cx="170" cy="320" r="13" fill="#1b4332" stroke="#52b788" stroke-width="3"/>
+                    <circle cx="170" cy="320" r="5" fill="#52b788">
+                        <animate attributeName="r" values="4;6;4" dur="2.5s" repeatCount="indefinite"/>
+                        <animate attributeName="opacity" values="1;0.6;1" dur="2.5s" repeatCount="indefinite"/>
+                    </circle>
+
+                    <circle cx="205" cy="332" r="8" fill="#2d6a4f" stroke="#52b788" stroke-width="1.5">
+                        <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+                    </circle>
+                    <text x="225" y="337" fill="rgba(255,255,255,.8)" font-size="10" font-weight="600" font-family="'KF','Noto Sans Arabic',sans-serif">قوبا</text>
+
+                    <path class="route-path" d="M790 360 Q810 340 830 300" fill="none" stroke="#c9a84c" stroke-width="4.5" stroke-dasharray="12,8" opacity="0.95">
+                        <animate attributeName="stroke-dashoffset" values="0;-40" dur="3s" repeatCount="indefinite"/>
+                    </path>
+                    <path class="route-path" d="M830 285 Q720 310 620 330 Q520 350 420 360 Q320 370 240 355 Q215 345 200 335" fill="none" stroke="#c9a84c" stroke-width="4.5" stroke-dasharray="12,8" marker-end="url(#routeArr)" opacity="0.95">
+                        <animate attributeName="stroke-dashoffset" values="0;-40" dur="3s" repeatCount="indefinite"/>
+                    </path>
+                    <path d="M830 285 Q720 310 620 330 Q520 350 420 360 Q320 370 240 355 Q215 345 200 335" fill="none" stroke="#c9a84c" stroke-width="14" opacity="0.15" filter="url(#softGlow)"/>
+
+                    <!-- <g>
+                        <animateTransform attributeName="transform" type="translate" values="470,330;370,345;270,352;195,340;470,330" dur="18s" repeatCount="indefinite"/>
+                        <g opacity=".8">
+                            <ellipse cx="0" cy="12" rx="18" ry="8" fill="#4a3520"/>
+                            <rect x="-3" y="4" width="6" height="10" rx="3" fill="#4a3520"/>
+                            <ellipse cx="0" cy="3" rx="6" ry="4.5" fill="#4a3520"/>
+                            <line x1="-14" y1="20" x2="-14" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="-6" y1="20" x2="-6" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="6" y1="20" x2="6" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="14" y1="20" x2="14" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="-4" cy="-2" r="3.5" fill="#2a1a0a"/>
+                            <path d="M-5 5 Q0 -2 5 5" fill="none" stroke="#5a4530" stroke-width="2"/>
+                            <rect x="-5" y="0" width="10" height="4" rx="1" fill="#8a6a40" opacity=".7"/>
+                            <circle cx="0" cy="-7" r="3.5" fill="#3d2810" opacity=".6"/>
+                            <rect x="-2" y="-11" width="4" height="4" rx="1" fill="#3d2810" opacity=".5"/>
+                            
+                            <ellipse cx="50" cy="12" rx="18" ry="8" fill="#4a3520"/>
+                            <rect x="47" y="4" width="6" height="10" rx="3" fill="#4a3520"/>
+                            <ellipse cx="50" cy="3" rx="6" ry="4.5" fill="#4a3520"/>
+                            <line x1="36" y1="20" x2="36" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="44" y1="20" x2="44" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="56" y1="20" x2="56" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <line x1="64" y1="20" x2="64" y2="32" stroke="#4a3520" stroke-width="2.5" stroke-linecap="round"/>
+                            <circle cx="46" cy="-2" r="3.5" fill="#2a1a0a"/>
+                            <path d="M45 5 Q50 -2 55 5" fill="none" stroke="#5a4530" stroke-width="2"/>
+                            <rect x="45" y="0" width="10" height="4" rx="1" fill="#8a6a40" opacity=".7"/>
+                            <circle cx="50" cy="-7" r="3.5" fill="#3d2810" opacity=".6"/>
+                            <rect x="48" y="-11" width="4" height="4" rx="1" fill="#3d2810" opacity=".5"/>
+                        </g>
+                    </g> -->
+
+                    <g transform="translate(500, 225)">
+                        <rect x="-80" y="-22" width="160" height="44" rx="12" fill="rgba(0,0,0,0.5)" stroke="rgba(201,168,76,0.3)" stroke-width="1.5"/>
+                        <text x="0" y="4" text-anchor="middle" fill="#c9a84c" font-size="14" font-weight="700" font-family="'KF','Noto Sans Arabic',sans-serif">~ ٤٠٠ کیلۆمەتر</text>
+                        <text x="0" y="18" text-anchor="middle" fill="rgba(201,168,76,0.6)" font-size="9" font-weight="500" font-family="'KF','Noto Sans Arabic',sans-serif">٨ ڕۆژ لە بیاباندا</text>
+                    </g>
+
+                    <g transform="translate(930,70)">
+                        <circle r="30" fill="rgba(201,168,76,.08)" stroke="rgba(201,168,76,.25)" stroke-width="1.5"/>
+                        <circle r="22" fill="none" stroke="rgba(201,168,76,.12)" stroke-width=".5"/>
+                        <circle r="16" fill="rgba(201,168,76,.05)" stroke="rgba(201,168,76,.08)" stroke-width=".5"/>
+                        <path d="M0,-18 L3,-3 L0,2 L-3,-3Z" fill="rgba(201,168,76,.9)"/>
+                        <path d="M0,18 L3,3 L0,-2 L-3,3Z" fill="rgba(255,255,255,.25)"/>
+                        <path d="M-18,0 L-3,3 L2,0 L-3,-3Z" fill="rgba(255,255,255,.15)"/>
+                        <path d="M18,0 L3,3 L-2,0 L3,-3Z" fill="rgba(255,255,255,.15)"/>
+                        <text x="0" y="-24" text-anchor="middle" fill="rgba(201,168,76,.9)" font-size="11" font-weight="800" font-family="'KF','Noto Sans Arabic',sans-serif">N</text>
+                        <text x="0" y="26" text-anchor="middle" fill="rgba(201,168,76,.4)" font-size="7" font-weight="600" font-family="'KF','Noto Sans Arabic',sans-serif">S</text>
+                        <text x="-26" y="4" text-anchor="middle" fill="rgba(201,168,76,.4)" font-size="7" font-weight="600" font-family="'KF','Noto Sans Arabic',sans-serif">W</text>
+                        <text x="26" y="4" text-anchor="middle" fill="rgba(201,168,76,.4)" font-size="7" font-weight="600" font-family="'KF','Noto Sans Arabic',sans-serif">E</text>
+                    </g>
+                </svg>
+
+                <div class="map-legend">
+                    <div class="map-legend-item">
+                        <span class="dot gold"></span>
+                        شاری پیرۆز
+                    </div>
+                    <div class="map-legend-item">
+                        <span class="dot green"></span>
+                        شوێنی گەیشتن
+                    </div>
+                    <div class="map-legend-item">
+                        <span class="dot line"></span>
+                        ڕێگەی کۆچ
+                    </div>
+                </div>
+            </div>
+            <div class="map-info-cards">
+                <div class="map-stop fi">
+                    <div class="stop-number">١</div>
+                    <div class="map-stop-badge">سەرەتا</div>
+                    <h4>مەککەی پیرۆز</h4>
+                    <p>شەوی کۆچ — دەستپێکردنی مێژوو</p>
+                </div>
+                <div class="map-stop fi fd1">
+                    <div class="stop-number">٢</div>
+                    <div class="map-stop-badge">شاردنەوە</div>
+                    <h4>ئەشکەوتی سەور</h4>
+                    <p>٣ ڕۆژ — حیکمەتی ستراتیژی</p>
+                </div>
+                <div class="map-stop fi fd2">
+                    <div class="stop-number">٣</div>
+                    <div class="map-stop-badge">گەشت</div>
+                    <h4>ڕێگەی بیابان</h4>
+                    <p>٨ ڕۆژ — ڕێنمایی شارەزا</p>
+                </div>
+                <div class="map-stop fi fd3">
+                    <div class="stop-number">٤</div>
+                    <div class="map-stop-badge">گەیشتن</div>
+                    <h4>قوبا · مەدینە</h4>
+                    <p>سەرەتای دەوڵەتی نوێی ئیسلامی</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="s3" id="plan">
+        <div class="section-inner">
+            <div class="section-header fi">
+                <span class="section-tag"><i class="fas fa-circle fa-xs"></i> بەشی سێیەم</span>
+                <h2>پلانی ستراتیژیی کۆچەکە</h2>
+                <div class="ornament-line" style="--gold:rgba(201,168,76,.35)"><i class="fas fa-star-and-crescent" style="color:rgba(201,168,76,.5)"></i></div>
+                <p>وانەیەک لە ستراتیژی، بەڕێوەبردنی قەیران، و سەرکردایەتیی مرۆیی</p>
+            </div>
+            <div class="timeline">
+                <div class="tl-item fi">
+                    <div class="tl-num">١</div>
+                    <div class="tl-card">
+                        <div class="tl-step">هەنگاوی یەکەم</div>
+                        <h3>قوربانیدان — عەلی کوڕی ئەبو تالیب</h3>
+                        <p>خوای گەورە پێغەمبەری (د.خ) لە پلانەکە ئاگادار کردەوە. پێغەمبەر (د.خ) داوای لە عەلی کوڕی ئەبو تالیب کرد لە جێگەکەیدا بخەوێت بۆ چەواشەکردنی دوژمن. عەلی بەبێ ترس قبووڵی کرد و بووە نموونەی قوربانیدانی ڕاستەقینە.</p>
+                    </div>
+                </div>
+                <div class="tl-item fi fd1">
+                    <div class="tl-num">٢</div>
+                    <div class="tl-card">
+                        <div class="tl-step">هەنگاوی دووەم</div>
+                        <h3>هاوەڵی دڵسۆز — ئەبوبەکری سدیق</h3>
+                        <p>ئەبوبەکری سدیق تاکە هاوەڵی پێغەمبەر بوو لەم گەشتە مێژووییەدا. گیان و ماڵی خۆی بەخشییە گەشتەکە. ئەسما و عەبدوڵڵای کوڕیشی هەر یەکەیان ڕۆڵێکی گرنگیان لەم ئۆپەراسیۆنەدا هەبوو.</p>
+                    </div>
+                </div>
+                <div class="tl-item fi fd2">
+                    <div class="tl-num">٣</div>
+                    <div class="tl-card">
+                        <div class="tl-step">هەنگاوی سێیەم</div>
+                        <h3>شاردنەوەی شوێنپێ — ئەشکەوتی سەور</h3>
+                        <p>لەجیاتی ئەوەی ڕاستەوخۆ بەرەو باکوور بڕۆن، بەرەو باشوور چوون بۆ ئەشکەوتی سەور. ئەمە تاقتیكێکی ستراتیژی بوو. عەبدوڵڵای کوڕی ئەبوبەکر هەواڵەکانی مەککەی بۆ دەبردن، و عامری کوڕی فوهەیرەش شوێنپێیەکانی دەشاردەوە.</p>
+                    </div>
+                </div>
+                <div class="tl-item fi fd3">
+                    <div class="tl-num">٤</div>
+                    <div class="tl-card">
+                        <div class="tl-step">هەنگاوی چوارەم</div>
+                        <h3>شارەزای ڕێگە — عەبدوڵڵای کوڕی ئورەیقت</h3>
+                        <p>پێغەمبەر (د.خ) پشتی بە عەبدوڵڵای کوڕی ئورەیقت بەست وەک ڕێبەرێکی شارەزای بیابان — هەرچەندە هێشتا موسڵمانیش نەبوو! ئەمە سەرکردایەتییەکی واقیعبینانە دەردەخات: پشتبەستن بە لێهاتوویی بێ گوێدانە جیاوازییەکان.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="s4" id="moments">
+        <div class="section-inner">
+            <div class="section-header fi">
+                <span class="section-tag"><i class="fas fa-circle fa-xs"></i> بەشی چوارەم</span>
+                <h2>دیمەنە هەرە کاریگەرەکان</h2>
+                <div class="ornament-line"><i class="fas fa-heart"></i></div>
+                <p>ئەو ساتانەی مێژوویان دروستکرد — وشە نەمرەکان</p>
+            </div>
+            <div class="quotes-wrap fi">
+                <div class="quote-slide active">
+                    <div class="qmark"><i class="fas fa-quote-right"></i></div>
+                    <p class="arabic-hadith">« مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا؟ »</p>
+                    <div class="kurd-trans">
+                        <strong>وەرگێڕانی کوردی:</strong><br/>
+                        « گومانت چییە ئەی ئەبوبەکر بە دوو کەس کە خوای گەورە سێیەمیانە؟ »<br/>
+                        ئەمە پێغەمبەر (د.خ) فەرمووی کاتێک دوژمنەکان گەیشتنە بەردەم ئەشکەوتی سەور.
+                    </div>
+                    <div class="q-src"><i class="fas fa-book-open"></i> سەحیحی بوخاری</div>
+                </div>
+                <div class="quote-slide">
+                    <div class="qmark"><i class="fas fa-quote-right"></i></div>
+                    <p class="arabic-hadith">« لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا »</p>
+                    <div class="kurd-trans">
+                        <strong>وەرگێڕانی کوردی:</strong><br/>
+                        « خەمگین مەبە، بێگومان خوا لەگەڵمانە »<br/>
+                        ئایەتی قورئانی پیرۆز کە لەم ساتەدا دابەزی — سوورەتی تەوبە، ئایەتی ٤٠.
+                    </div>
+                    <div class="q-src"><i class="fas fa-quran"></i> سوورەتی تەوبە · ٤٠</div>
+                </div>
+                <div class="quote-slide">
+                    <div class="qmark"><i class="fas fa-quote-right"></i></div>
+                    <p class="arabic-hadith">« اللَّهُمَّ لَا هِجْرَةَ بَعْدَ الْفَتْحِ »</p>
+                    <div class="kurd-trans">
+                        <strong>وەرگێڕانی کوردی:</strong><br/>
+                        « خوایە، هیچ کۆچێک نەماوە دوای فەتحی مەککە »<br/>
+                        وشەکانی پێغەمبەر (د.خ) لە کاتی ڕزگارکردنی مەککەدا — کە کۆچ ئامانجەکەی خۆی پێکا.
+                    </div>
+                    <div class="q-src"><i class="fas fa-book-open"></i> سەحیحی بوخاری</div>
+                </div>
+                <div class="q-dots">
+                    <button class="q-dot on" data-i="0"></button>
+                    <button class="q-dot" data-i="1"></button>
+                    <button class="q-dot" data-i="2"></button>
+                </div>
+            </div>
+
+            <div class="suraqah-card fi fd2">
+                <div class="suraqah-icon"><i class="fas fa-horse-head"></i></div>
+                <div>
+                    <div class="prophecy-badge"><i class="fas fa-eye"></i> پێشبینییەکی مەزن</div>
+                    <h3>سوراقەی کوڕی مالیک و گیرخواردنی ئەسپەکەی</h3>
+                    <p>
+                        سوراقەی کوڕی مالیک یەکێک بوو لەوانەی کە بەدوای پێغەمبەردا (د.خ) دەگەڕان بۆ وەرگرتنی خەڵاتەکە. چەند جارێک ئەسپەکەی لەقەی خوارد و کەوتە سەر زەوی. لێرەدا تێگەیشت کە هێزێکی گەورەتر دەیپارێزێت و بڕیاریدا بگەڕێتەوە.
+                        <br/><br/>
+                        لەو کاتەدا پێغەمبەر (د.خ) پێشبینییەکی مەزنی کرد و فەرمووی: <strong>«ئەی سوراقە، چۆن دەبیت کاتێک بازنەکانی کیسرا لە دەست دەکەیت؟»</strong> — پێشبینییەک کە ساڵانێک دواتر لە سەردەمی خەلافەتی عومەردا هاتە دی.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="s5" id="arrival">
+        <div class="section-inner">
+            <div class="section-header fi">
+                <span class="section-tag"><i class="fas fa-circle fa-xs"></i> بەشی پێنجەم</span>
+                <h2>گەیشتن بە مەدینە</h2>
+                <div class="ornament-line"><i class="fas fa-mosque"></i></div>
+                <p>کاتێک سەرفرازی بەدەستهات — پێشوازییە مێژووییەکە</p>
+            </div>
+            <div class="arrival-grid">
+                <div class="arrival-card fi">
+                    <div class="arr-hd">
+                        <div class="arr-hd-ico"><i class="fas fa-mosque"></i></div>
+                        <div>
+                            <h3>مزگەوتی قوبا</h3>
+                            <span>یەکەم مزگەوتی مێژووی ئیسلام</span>
+                        </div>
+                    </div>
+                    <div class="arr-body">
+                        پێغەمبەر (د.خ) گەیشتە ناوچەی قوبا لە دەرەوەی مەدینە. لەوێدا یەکەم مزگەوتی مێژووی ئیسلامی بنیاتنا. قورئان دەفەرموێت کە بناغەکەی لەسەر تەقوا دانراوە. ئەمە هێمایەکە کە دروستکردنی مزگەوت و لایەنی ڕۆحیی خستە پێش هەموو شتێکەوە.
+                    </div>
+                </div>
+                <div class="arrival-card fi fd1">
+                    <div class="arr-hd">
+                        <div class="arr-hd-ico"><i class="fas fa-star-and-crescent"></i></div>
+                        <div>
+                            <h3>پێشوازییە مێژووییەکە</h3>
+                            <span>خۆشیی ئەنسارەکان</span>
+                        </div>
+                    </div>
+                    <div class="arr-body">
+                        کاتێک پێغەمبەر (د.خ) گەیشتە مەدینە، خەڵکی شارەکە (ئەنسار) بە جۆش و خروشەوە چوونە سەر بانەکان. پیاو و ژن و منداڵ پێشوازییان لێکرد و بە خۆشییەوە ئەم سروودە نەمرەکەیان دەگوتەوە:
+                        <div class="anthem-box">
+                            <div class="anthem-ar">طَلَعَ الْبَدْرُ عَلَيْنَا مِنْ ثَنِيَّاتِ الْوَدَاعِ</div>
+                            <div class="anthem-tr">مانگی چواردەمان بۆ هەڵهات، لە کێوەکانی (سەنییەتول وەداع)ەوە</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="s6" id="achievements">
+        <div class="section-inner">
+            <div class="section-header fi">
+                <span class="section-tag"><i class="fas fa-circle fa-xs"></i> بەشی شەشەم</span>
+                <h2>گرنگی و دەستکەوتەکانی کۆچ</h2>
+                <div class="ornament-line"><i class="fas fa-award"></i></div>
+                <p>ئەو گۆڕانکارییانەی کە مێژووی مرۆڤایەتییان گۆڕی</p>
+            </div>
+            <div class="ach-grid">
+                <div class="ach-card fi">
+                    <div class="ach-check"><i class="fas fa-check"></i></div>
+                    <h3>بنیاتنانی دەوڵەت و ناسنامە</h3>
+                    <p>کۆچکردن قۆناغەکەی گۆڕی: لە بانگەوازێکی تاکەکەسییەوە بۆ دروستکردنی دەوڵەتێک بە یاسا و کۆمەڵگەیەکی دیاریکراوەوە. مەدینە بووە ناوەندی شارستانییەتی نوێ.</p>
+                    <span class="ach-tag"><i class="fas fa-arrow-left"></i> گۆڕانکاریی ستراتیژی</span>
+                </div>
+                <div class="ach-card fi fd1">
+                    <div class="ach-check"><i class="fas fa-check"></i></div>
+                    <h3>بەڵگەنامەی مەدینە</h3>
+                    <p>یەکەم دەستووری مەدەنی لە مێژوودا. مافی هاووڵاتیبوون و بەرگریی هاوبەش بۆ موسڵمانان، جوولەکەکان، و ئەوانی تریش دیاری کرا — کە بووە بنەمایەک بۆ یاسای نێودەوڵەتی.</p>
+                    <span class="ach-tag"><i class="fas fa-arrow-left"></i> دەستووری مەدەنی</span>
+                </div>
+                <div class="ach-card fi fd2">
+                    <div class="ach-check"><i class="fas fa-check"></i></div>
+                    <h3>برایەتیی نێوان موهاجیر و ئەنسار</h3>
+                    <p>پێغەمبەر (د.خ) پەیمانی برایەتیی خستە نێوان موهاجیرەکان و ئەنسار. هەر ئەنسارییەک ماڵ و سامانی خۆی لەگەڵ براکەیدا بەش کرد، کە بەرزترین نموونەی هاوکاریی مرۆڤایەتییە.</p>
+                    <span class="ach-tag"><i class="fas fa-arrow-left"></i> یەکڕیزیی مرۆڤایەتی</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== PODCASTS / VIDEOS SECTION ===== -->
+<section class="s-podcast" id="podcasts">
+    <div class="section-inner">
+        <div class="section-header fi">
+            <span class="section-tag"><i class="fas fa-circle fa-xs"></i> پۆدکاست و ڤیدیۆ</span>
+            <h2>چیرۆکی کۆچ لە ڕێگەی ڤیدیۆوە</h2>
+            <div class="ornament-line"><i class="fas fa-play-circle"></i></div>
+            <p>کلیک لەسەر هەر ڤیدیۆیەک بکە بۆ بینینی لە یوتیوب</p>
+        </div>
+        <div class="podcast-grid">
+            <!-- Podcast 1 -->
+            <a href="https://youtu.be/nwdlOq74eTQ?si=oUwIcgApUyFoV6Sl" target="_blank" rel="noopener noreferrer" class="podcast-card fi">
+                <div class="podcast-thumbnail">
+                    <img src="photos/thumbnail/first.jpg" alt="کۆچی پێغەمبەر - ڤیدیۆی ١" loading="lazy"/>
+                    <div class="podcast-play"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="podcast-info">
+                    <h3>ئەوەی دەربارەی ژیاننامەی پێغەمبەر دەبێت بیزانیت!</h3>
+                    <p>Nma media</p>
+                    <span class="podcast-source"><i class="fab fa-youtube"></i> یوتیوب</span>
+                </div>
+            </a>
+
+            <!-- Podcast 2 -->
+            <a href="https://www.youtube.com/watch?v=VIDEO_ID_2" target="_blank" rel="noopener noreferrer" class="podcast-card fi fd1">
+                <div class="podcast-thumbnail">
+                    <img src="https://img.youtube.com/vi/VIDEO_ID_2/maxresdefault.jpg" alt="کۆچی پێغەمبەر - ڤیدیۆی ٢" loading="lazy"/>
+                    <div class="podcast-play"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="podcast-info">
+                    <h3>ناونیشانی ڤیدیۆی دووەم</h3>
+                    <p>کورتەیەکی کورت لەسەر ڤیدیۆکە</p>
+                    <span class="podcast-source"><i class="fab fa-youtube"></i> یوتیوب</span>
+                </div>
+            </a>
+
+            <!-- Podcast 3 -->
+            <a href="https://www.youtube.com/watch?v=VIDEO_ID_3" target="_blank" rel="noopener noreferrer" class="podcast-card fi fd2">
+                <div class="podcast-thumbnail">
+                    <img src="https://img.youtube.com/vi/VIDEO_ID_3/maxresdefault.jpg" alt="کۆچی پێغەمبەر - ڤیدیۆی ٣" loading="lazy"/>
+                    <div class="podcast-play"><i class="fas fa-play"></i></div>
+                </div>
+                <div class="podcast-info">
+                    <h3>ناونیشانی ڤیدیۆی سێیەم</h3>
+                    <p>کورتەیەکی کورت لەسەر ڤیدیۆکە</p>
+                    <span class="podcast-source"><i class="fab fa-youtube"></i> یوتیوب</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TIME COUNTER SECTION ===== -->
+<section class="s-counter" id="time-counter">
+    <div class="section-inner">
+        <div class="section-header fi">
+            <span class="section-tag"><i class="fas fa-circle fa-xs"></i> ژمێرەری کات</span>
+            <h2>ئێستە چەند بەسەر کۆچی پێغەمبەر (د.خ) تێپەڕیوە؟</h2>
+            <div class="ornament-line"><i class="fas fa-clock"></i></div>
+            <p>ژمێرەری کات کە نیشانی دەدات چەند ساڵ، مانگ و ڕۆژ بەسەر ئەم ڕووداوە مێژووییە گەورەیەدا تێپەڕیوە</p>
+        </div>
+        <div class="counter-box fi">
+            <div class="counter-decoration">
+                <span class="decoration-star"><i class="fas fa-star"></i></span>
+                <span class="decoration-star"><i class="fas fa-star"></i></span>
+                <span class="decoration-star"><i class="fas fa-star"></i></span>
+                <span class="decoration-star"><i class="fas fa-star"></i></span>
+                <span class="decoration-star"><i class="fas fa-star"></i></span>
+            </div>
+            <div class="counter-display">
+                <div class="counter-item">
+                    <div class="counter-number" id="counter-years">٠</div>
+                    <div class="counter-label">ساڵ</div>
+                    <div class="counter-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="counter-divider"><i class="fas fa-arrow-left"></i></div>
+                <div class="counter-item">
+                    <div class="counter-number" id="counter-months">٠</div>
+                    <div class="counter-label">مانگ</div>
+                    <div class="counter-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="counter-divider"><i class="fas fa-arrow-left"></i></div>
+                <div class="counter-item">
+                    <div class="counter-number" id="counter-days">٠</div>
+                    <div class="counter-label">ڕۆژ</div>
+                    <div class="counter-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="counter-divider"><i class="fas fa-arrow-left"></i></div>
+                <div class="counter-item">
+                    <div class="counter-number" id="counter-hours">٠</div>
+                    <div class="counter-label">کاتژمێر</div>
+                    <div class="counter-bar"><span style="width: 100%"></span></div>
+                </div>
+                <div class="counter-divider"><i class="fas fa-arrow-left"></i></div>
+                <div class="counter-item">
+                    <div class="counter-number" id="counter-minutes">٠</div>
+                    <div class="counter-label">خولەک</div>
+                    <div class="counter-bar"><span style="width: 100%"></span></div>
+                </div>
+            </div>
+            <div class="counter-hijri">
+                <span><i class="fas fa-moon"></i> ساڵی کۆچی: <strong id="hijri-year">١٤٤٨</strong></span>
+                <span><i class="fas fa-calendar-alt"></i> ڕێکەوتی کۆچ: ١ی ڕەبیعەلئەووەل، ساڵی ١٤ی کۆچی</span>
+                <span><i class="fas fa-calendar-day"></i> ٢٠ی ئەیلوولی ٦٢٢ی زایینی</span>
+            </div>
+             <div class="counter-note">
+                <i class="fas fa-info-circle"></i>
+                ئەم ژمێرەیە لەسەر بنەمای <strong>ساڵی زایینی (خۆری)</strong> حساب کراوە 
+                <span class="note-divider">•</span>
+                کۆچ لە ٢٠ی ئەیلوولی ٦٢٢ی زایینی دەستی پێکردووە
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =====  TIMELINE SECTION ===== -->
+<section class="s-timeline-full" id="full-timeline">
+    <div class="section-inner">
+        <div class="section-header fi">
+            <span class="section-tag"><i class="fas fa-circle fa-xs"></i> تایمڵاینی تەواو</span>
+            <h2>هەموو ڕووداوەکانی کۆچ لە یەک تایمڵاین</h2>
+            <div class="ornament-line"><i class="fas fa-clock"></i></div>
+            <p>لە پلانەکانی دارولنەدوەوە تا گەیشتن بە مەدینە — گەشتێک کە مێژووی مرۆڤایەتی گۆڕی</p>
+        </div>
+
+        <div class="timeline-full">
+            <!-- ===== Event 1 ===== -->
+            <div class="tl-full-item fi">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ٢٦ی سەفەر، ساڵی ١٤ی کۆچی</span>
+                        <span class="tl-full-step">١</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>پلانی دارولنەدوە — پلانی کوشتنی پێغەمبەر</h3>
+                        <p>قوڕەیشییەکان لە دارولنەدوەدا کۆبوونەوە و بڕیاریاندا کە لە هەر هۆزێکەوە گەنجێک هەڵبژێرن بۆ کوشتنی پێغەمبەر (د.خ)، تا خوێنەکە بەسەر هۆزەکاندا دابەش ببێت و بنی هاشم نەتوانن تۆڵە بکەنەوە.</p>
+                        <div class="tl-full-tag"><i class="fas fa-skull"></i> پلانی تیرۆرکردن</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 2 ===== -->
+            <div class="tl-full-item fi fd1">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ٢٧ی سەفەر، ساڵی ١٤ی کۆچی</span>
+                        <span class="tl-full-step">٢</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>ئاگادارکردنەوەی خوا — دەستپێکردنی کۆچ</h3>
+                        <p>خوای گەورە پێغەمبەری (د.خ) لە پلانی قوڕەیش ئاگادار کردەوە. پێغەمبەر (د.خ) ئەبوبەکری سدیقی بانگهێشت کرد بۆ کۆچکردن. ئەبوبەکر بە دڵخۆشییەوە قبووڵی کرد و ویستی بەشێک لە ئەم گەشتە گەورەیەدا بەشداری بکات.</p>
+                        <div class="tl-full-tag"><i class="fas fa-bell"></i> ئاگاداری خوایی</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 3 ===== -->
+            <div class="tl-full-item fi fd2">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ٢٨ی سەفەر، ساڵی ١٤ی کۆچی (شەوی کۆچ)</span>
+                        <span class="tl-full-step">٣</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>شەوی کۆچ — عەلی لە جێگەی پێغەمبەردا دەخەوێت</h3>
+                        <p>پێغەمبەر (د.خ) لە ماڵەکەی خۆیدا بوو. فەرشتەکانی جبرائیل هات و پێی ڕاگەیاند کە دەبێت کۆچ بکات. پێغەمبەر (د.خ) داوای لە عەلی کوڕی ئەبو تالیب کرد کە لە جێگەکەیدا بخەوێت تا دوژمنان بتەڵێنن. عەلی بەبێ هیچ ترسێک قبووڵی کرد.</p>
+                        <div class="tl-full-tag"><i class="fas fa-bed"></i> قوربانیدانی عەلی</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 4 ===== -->
+            <div class="tl-full-item fi fd3">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ٢٩ی سەفەر، ساڵی ١٤ی کۆچی</span>
+                        <span class="tl-full-step">٤</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>دەرچوون لە مەککە — ڕێگای باشوور</h3>
+                        <p>پێغەمبەر (د.خ) و ئەبوبەکر لە شەودا لە مەککە دەرچوون. لەجیاتی ئەوەی بەرەو باکوور بڕۆن (ئاڕاستەی مەدینە)، بەرەو باشووری مەککە چوون بۆ ئەشکەوتی سەور، بۆ ئەوەی دوژمنان گومان بکەن و پێیان بوایە بەرەو مەدینە ڕۆیشتوون.</p>
+                        <div class="tl-full-tag"><i class="fas fa-route"></i> ڕێگای ستراتیژی</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 5 ===== -->
+            <div class="tl-full-item fi fd4">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ١ی ڕەبیعەلئەووەل، ساڵی ١٤ی کۆچی</span>
+                        <span class="tl-full-step">٥</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>گەیشتن بە ئەشکەوتی سەور — ٣ ڕۆژ لە ئەشکەوتدا</h3>
+                        <p>پێغەمبەر (د.خ) و ئەبوبەکر گەیشتنە ئەشکەوتی سەور و ٣ ڕۆژ لەوێدا مانه‌وە. عەبدوڵڵای کوڕی ئەبوبەکر هەواڵەکانی مەککەی بۆ دەهێنا، و عامری کوڕی فوهەیرە شوێنپێیەکانی دەشاردەوە. دوژمنان گەیشتنە بەردەم ئەشکەوتەکە بەڵام نەیانبینی.</p>
+                        <div class="tl-full-tag"><i class="fas fa-mountain"></i> پەناگە لە ئەشکەوت</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 6 ===== -->
+            <div class="tl-full-item fi fd5">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ٤ی ڕەبیعەلئەووەل، ساڵی ١٤ی کۆچی</span>
+                        <span class="tl-full-step">٦</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>دەرچوون لە ئەشکەوت — دەستپێکردنی گەشتەکە</h3>
+                        <p>پێغەمبەر (د.خ) و ئەبوبەکر لە ئەشکەوتی سەور دەرچوون. عەبدوڵڵای کوڕی ئورەیقت (کە موسڵمان نەبوو بەڵام شارەزای ڕێگا بوو) وەک ڕێبەری بیابان هەڵبژێردرا. ئەمە ستراتیژییەکی مەزنی پێغەمبەر بوو کە پشتی بە لێهاتوویی بەست نەک بە دین.</p>
+                        <div class="tl-full-tag"><i class="fas fa-compass"></i> ڕێنمایی شارەزا</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 7 ===== -->
+            <div class="tl-full-item fi fd6">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ٥-١٢ی ڕەبیعەلئەووەل، ساڵی ١٤ی کۆچی</span>
+                        <span class="tl-full-step">٧</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>گەشتەکە — ٨ ڕۆژ لە بیاباندا</h3>
+                        <p>پێغەمبەر (د.خ) و ئەبوبەکر بە ڕێگای بیابانەکەدا بەرەو مەدینە گەشتیان کرد. لەم ماوەیەدا چەندین ڕووداوی سەرنجڕاکێش ڕوویدا، لەوانە چیرۆکی سوراقەی کوڕی مالیک کە بەدوایاندا گەڕا بەڵام نەیتوانی بیدۆزێت و دواتر موسڵمان بوو.</p>
+                        <div class="tl-full-tag"><i class="fas fa-camel"></i> ٨ ڕۆژ لە بیابان</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 8 ===== -->
+            <div class="tl-full-item fi fd7">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ١٢ی ڕەبیعەلئەووەل، ساڵی ١٤ی کۆچی (ڕۆژی دووشەممە)</span>
+                        <span class="tl-full-step">٨</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>گەیشتن بە قوبا — یەکەم مزگەوت</h3>
+                        <p>پێغەمبەر (د.خ) گەیشتە ناوچەی قوبا لە دەرەوەی مەدینە. لەوێدا یەکەم مزگەوتی مێژووی ئیسلامی بنیاتنا. مزگەوتی قوبا کە خوای گەورە لە قورئاندا ستایشی کردووە، هێمایەکە بۆ بنیاتنانی کۆمەڵگەیەکی نوێ لەسەر بنەمای تەقوا.</p>
+                        <div class="tl-full-tag"><i class="fas fa-mosque"></i> یەکەم مزگەوت</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== Event 9 ===== -->
+            <div class="tl-full-item fi fd8">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot"></div>
+                    <div class="tl-full-line"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-header">
+                        <span class="tl-full-date"><i class="far fa-calendar-alt"></i> ١٦ی ڕەبیعەلئەووەل، ساڵی ١٤ی کۆچی (ڕۆژی هەینی)</span>
+                        <span class="tl-full-step">٩</span>
+                    </div>
+                    <div class="tl-full-body">
+                        <h3>گەیشتن بە مەدینە — پێشوازییە مێژووییەکە</h3>
+                        <p>پێغەمبەر (د.خ) لە ڕۆژی هەینیدا گەیشتە مەدینە. خەڵکی مەدینە (ئەنسار) بە جۆش و خروشەوە پێشوازییان لێکرد و ئەم سروودە نەمرەیان دەگوت: «طَلَعَ الْبَدْرُ عَلَيْنَا...» (مانگی چواردەمان بۆ هەڵهات). پێغەمبەر (د.خ) چووە ناو مەدینە و دەستی بە دروستکردنی کۆمەڵگەیەکی نوێ کرد.</p>
+                        <div class="tl-full-tag"><i class="fas fa-star"></i> سەرەتای دەوڵەتی ئیسلامی</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== End Line ===== -->
+            <div class="tl-full-item">
+                <div class="tl-full-marker">
+                    <div class="tl-full-dot tl-full-dot-end"></div>
+                </div>
+                <div class="tl-full-content">
+                    <div class="tl-full-end">
+                        <i class="fas fa-flag-checkered"></i>
+                        <span>کۆچ تەواو بوو — سەرەتای مێژووی نوێ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ===== RESOURCES SECTION ===== -->
+<section class="s-resources" id="resources">
+    <div class="section-inner">
+        <div class="section-header fi">
+            <span class="section-tag"><i class="fas fa-circle fa-xs"></i> سەرچاوەکان</span>
+            <h2>سەرچاوەکان و پەراوێزەکان</h2>
+            <div class="ornament-line"><i class="fas fa-book"></i></div>
+            <p>ئەو سەرچاوانەی کە لە ئامادەکردنی ئەم پەڕەیەدا بەکارهاتوون</p>
+        </div>
+        <div class="resources-grid">
+            <div class="resource-card fi">
+                <div class="resource-icon"><i class="fas fa-quran"></i></div>
+                <div class="resource-content">
+                    <h3>قورئانی پیرۆز</h3>
+                    <p>سوورەتی تەوبە، ئایەتی ٤٠ — «لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا»</p>
+                    <span class="resource-type">سەرچاوەی سەرەکی</span>
+                </div>
+            </div>
+
+            <div class="resource-card fi fd1">
+                <div class="resource-icon"><i class="fas fa-book-open"></i></div>
+                <div class="resource-content">
+                    <h3>سەحیحی بوخاری</h3>
+                    <p>کتاب المناقب، باب هجرة النبي — ئەحادیسی پەیوەندیدار بە کۆچی پێغەمبەر (د.خ)</p>
+                    <span class="resource-type">سەرچاوەی فرە</span>
+                </div>
+            </div>
+
+            <div class="resource-card fi fd2">
+                <div class="resource-icon"><i class="fas fa-book"></i></div>
+                <div class="resource-content">
+                    <h3>سیرەی ئیبن هیشام</h3>
+                    <p>کتاب السیرة النبویة — بەشەکانی پەیوەندیدار بە کۆچ و ڕووداوەکانی پێش و دوای کۆچ</p>
+                    <span class="resource-type">سەرچاوەی مێژوویی</span>
+                </div>
+            </div>
+
+            <div class="resource-card fi fd3">
+                <div class="resource-icon"><i class="fas fa-history"></i></div>
+                <div class="resource-content">
+                    <h3>تاریخ الطبري</h3>
+                    <p>مێژووی پێغەمبەران و پاشاکان — بەشی کۆچی پێغەمبەر (د.خ)</p>
+                    <span class="resource-type">سەرچاوەی مێژوویی</span>
+                </div>
+            </div>
+
+            <div class="resource-card fi fd4">
+                <div class="resource-icon"><i class="fas fa-map"></i></div>
+                <div class="resource-content">
+                    <h3>نەخشە و جوگرافیای عەرەبستان</h3>
+                    <p>ڕێگاکانی کۆچ و شوێنە مێژووییەکان — مەککە، مەدینە، ئەشکەوتی سەور، قوبا</p>
+                    <span class="resource-type">سەرچاوەی جوگرافی</span>
+                </div>
+            </div>
+
+            <div class="resource-card fi fd5">
+                <div class="resource-icon"><i class="fas fa-graduation-cap"></i></div>
+                <div class="resource-content">
+                    <h3>توێژینەوە ئەکادیمییەکان</h3>
+                    <p>توێژینەوە مێژووییەکان لەسەر کۆچی پێغەمبەر و دەستکەوتەکانی — ستراتیژی و مۆدیریەتی قەیران</p>
+                    <span class="resource-type">سەرچاوەی ئەکادیمی</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="s-share">
+        <div class="share-inner fi">
+            <div class="share-icon-big"><i class="fas fa-share-nodes"></i></div>
+            <h2>بەشداری بەم مێژووە بکە</h2>
+            <p>ئەم مێژووە گرنگە لەگەڵ کەسانی تر بەش بکە. دەتوانیت پەڕەکە وەک PDF دابگریت یان بەستەرەکەی بنێریت.</p>
+            <div class="share-btns">
+                <button class="share-btn share-btn-pdf" id="btn-pdf" onclick="downloadPDF()">
+                    <i class="fas fa-file-pdf"></i> داگرتنی وەک PDF
+                </button>
+                <button class="share-btn share-btn-share" onclick="shareLink()">
+                    <i class="fas fa-link"></i> لەبەرگرتنەوەی بەستەر
+                </button>
+            </div>
+            <div class="share-note"><i class="fas fa-info-circle"></i> PDF ڕاستەوخۆ لە ئامێرەکەتەوە دروست دەکرێت</div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo"><i class="fas fa-moon"></i> کۆچی پێغەمبەر (د.خ)</div>
+            <p class="footer-p">
+                ساڵیادی کۆچی پێغەمبەر (د.خ) یادکردنەوەی ئومێد، پلانداڕشتن، قوربانیدان، و پێکەوەژیانە. ئەم مێژووە پێمان دەڵێت: سەرکەوتن تەنیا پەیوەست نییە بە هێزەوە، بەڵکو پەیوەستە بە بینینی ستراتیژی و باوەڕێکی پتەو.
+            </p>
+            <div class="footer-links">
+                <a href="#home">سەرەوە</a>
+                <a href="#reasons">هۆکارەکان</a>
+                <a href="#route">نەخشەکە</a>
+                <a href="#plan">پلانەکە</a>
+                <a href="#moments">دیمەنەکان</a>
+                <a href="#achievements">دەستکەوتەکان</a>
+            </div>
+            <div class="footer-hr"></div>
+            <p class="footer-copy"><i class="far fa-copyright"></i> ٢٠٢٦ — هەموو مافەکان پارێزراون</p>
+        </div>
+    </footer>
+
+    <button id="back-top" title="گەڕانەوە بۆ سەرەوە"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
